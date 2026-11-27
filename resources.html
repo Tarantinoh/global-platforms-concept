@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resource library — Global Platforms concept prototype</title>
+<meta name="description" content="Search and filter toolkits, session plans, checklists and templates for the Global Platforms network.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<div class="concept-banner" role="note">
+  Concept prototype — an independent design exercise. Not an official ActionAid
+  website. All resources shown are fictional.
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">GP</span>
+      <span class="brand-text">Global Platforms<small>Concept prototype</small></span>
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resources.html" aria-current="page">Resources</a></li>
+        <li><a href="opportunities.html">Opportunities</a></li>
+        <li><a href="standards.html">Standards</a></li>
+        <li><a href="responsible.html">Responsible practice</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Resource library</p>
+        <h1>Find a resource</h1>
+        <p>
+          Toolkits, session plans, checklists and templates shared across the
+          network. Search by keyword, or narrow by topic, format and language.
+        </p>
+      </div>
+
+      <form class="filters" role="search" data-resource-filters aria-labelledby="filters-heading">
+        <h2 id="filters-heading" class="sr-only">Filter and search resources</h2>
+
+        <div class="field field-wide">
+          <label for="resource-search">Search resources</label>
+          <input id="resource-search" name="q" type="search"
+                 placeholder="e.g. consent, session plan, alt text"
+                 autocomplete="off">
+        </div>
+
+        <div class="field">
+          <label for="filter-format">Format</label>
+          <select id="filter-format" name="format">
+            <option value="all">All formats</option>
+            <option value="guide">Guide</option>
+            <option value="checklist">Checklist</option>
+            <option value="session-plan">Session plan</option>
+            <option value="template">Template</option>
+            <option value="one-pager">One-pager</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="filter-language">Language</label>
+          <select id="filter-language" name="language">
+            <option value="all">All languages</option>
+            <option value="english">English</option>
+            <option value="spanish">Spanish</option>
+            <option value="french">French</option>
+          </select>
+        </div>
+
+        <div class="field field-actions">
+          <button class="btn btn-primary" type="submit">Search</button>
+          <button class="btn btn-secondary" type="button" data-reset>Clear</button>
+        </div>
+
+        <div class="chip-row" role="group" aria-label="Filter by topic">
+          <button class="chip" type="button" data-topic="all" aria-pressed="true">All topics</button>
+          <button class="chip" type="button" data-topic="facilitation" aria-pressed="false">Facilitation</button>
+          <button class="chip" type="button" data-topic="accessibility" aria-pressed="false">Accessibility</button>
+          <button class="chip" type="button" data-topic="storytelling" aria-pressed="false">Storytelling</button>
+          <button class="chip" type="button" data-topic="responsible-practice" aria-pressed="false">Responsible practice</button>
+          <button class="chip" type="button" data-topic="learning" aria-pressed="false">Learning</button>
+          <button class="chip" type="button" data-topic="communication" aria-pressed="false">Communication</button>
+          <button class="chip" type="button" data-topic="operations" aria-pressed="false">Operations</button>
+        </div>
+      </form>
+
+      <p class="result-status" data-result-status role="status" aria-live="polite">
+        12 resources shown.
+      </p>
+    </div>
+  </section>
+
+  <section class="section section-tight" aria-label="Resource results">
+    <div class="wrap">
+      <ul class="card-grid">
+
+        <li class="resource-card" data-resource
+            data-topic="facilitation" data-format="guide" data-language="english"
+            data-search="running a first organising session facilitation guide workshop plan youth organising">
+          <span class="tag">Facilitation</span>
+          <h2>Running a first organising session</h2>
+          <p>A 90-minute session plan with materials, timings and adaptation notes for low-resource settings.</p>
+          <p class="resource-meta">Guide · English · 12 pages · Updated February 2026</p>
+        </li>
+
+        <li class="resource-card" data-resource
+            data-topic="accessibility" data-format="checklist" data-language="english"
+            data-search="accessible social media checklist alt text captions contrast plain language">
+          <span class="tag">Accessibility</span>
+          <h2>Accessible social media checklist</h2>
+          <p>Alt text, captions, contrast and plain-language rules for every channel we publish on.</p>
+          <p class="resource-meta">Checklist · English · 2 pages · Updated January 2026</p>
+        </li>
+
+        <li class="resource-card" data-resource
+            data-topic="storytelling" data-format="guide" data-language="english"
+            data-search="consent story ownership informed consent representation safeguarding privacy">
+          <span class="tag">Storytelling</span>
+          <h2>Consent and story ownership</h2>
+          <p>How to agree use, adaptation and withdrawal of a story before publication.</p>
+          <p class="resource-meta">Guide · English · 6 pages · Updated December 2025</p>
+        </li>
+
+        <li class="resource-card" data-resource
+            data-topic="facilitation" data-format="session-plan" data-language="english"
+            data-search="facilitating peer learning online webinar session plan zoom facilitation">
+          <span class="tag">Facilitation</span>
+          <h2>Facilitating peer learning online</h2>
+          <p>Structure, roles and timing for a 90-minute online peer exchange that keeps people talking.</p>
+          <p class="resource-meta">Session plan · English · 90 minutes · Updated November 2025</p>
+        </li>
+
+        <li class="resource-card" data-resource
+            data-topic="accessibility" data-format="guide" data-language="english"
+            data-search="plain language writing clear content readability editing accessible">
+          <span class="tag">Accessibility</span>
+          <h2>Plain language writing</h2>
+          <p>Turning long sentences and jargon into clear content — with before-and-after examples.</p>
+          <p class="resource-meta">Guide · English · 4 pages · Updated November 2025</p>
+        </li>
+
+        <li class="resource-card" data-resource
+            data-topic="responsible-practice" data-format="one-pager" data-language="english"
+            data-search="artificial intelligence ai safe use bias copyright accuracy human review communication">
+          <span class="tag">Responsible practice</span>
+          <h2>Using AI safely for communication</h2>
+          <p>What AI can help with, where it fails, and the checks to run before anything is published.</p>
+          <p class="resource-meta">One-pager · English · 1 page · Updated October 2025</p>
+        </li>
+
+        <li class="resource-card" data-resource
+            data-topic="operations" data-format="template" data-language="english"
+            data-search="budgeting youth led camp budget template spreadsheet costs logistics">
+          <span class="tag">Operations</span>
+          <h2>Budgeting a youth-led camp</h2>
+          <p>A simple budget template with the cost lines camps most often forget.</p>
+          <p class="resource-meta">Template · English · Spreadsheet · Updated September 2025</p>
+        </li>
+
+        <li class="resource-card" data-resource
+            data-topic="learning" data-format="guide" data-language="english"
+            data-search="monitoring participation evaluation data feedback learning reach engagement">
+          <span class="tag">Learning</span>
+          <h2>Monitoring participation</h2>
+          <p>Lightweight ways to track who takes part, what changes, and what to do with the findings.</p>
+          <p class="resource-meta">Guide · English · 8 pages · Updated September 2025</p>
+        </li>
+
+        <li class="resource-card" data-resource
+            data-topic="accessibility" data-format="checklist" data-language="english"
+            data-search="image descriptions alt text captions visual accessibility">
+          <span class="tag">Accessibility</span>
+          <h2>Writing useful image descriptions</h2>
+          <p>When to describe, how much detail to give, and what to leave out.</p>
+          <p class="resource-meta">Checklist · English · 1 page · Updated August 2025</p>
+        </li>
+
+        <li class="resource-card" data-resource
+            data-topic="facilitation" data-format="guide" data-language="spanish"
+            data-search="facilitar sesion organizacion guia facilitacion jovenes spanish">
+          <span class="tag">Facilitation</span>
+          <h2 lang="es">Facilitar una sesión de organización</h2>
+          <p lang="es">Plan de sesión de 90 minutos con materiales, tiempos y notas de adaptación.</p>
+          <p class="resource-meta">Guide · Spanish · 12 pages · Updated August 2025</p>
+        </li>
+
+        <li class="resource-card" data-resource
+            data-topic="accessibility" data-format="guide" data-language="english"
+            data-search="working with interpreters translation interpretation accessibility language">
+          <span class="tag">Accessibility</span>
+          <h2>Working with interpreters</h2>
+          <p>Briefing, pacing and turn-taking so interpretation works in practice, not just on paper.</p>
+          <p class="resource-meta">Guide · English · 5 pages · Updated July 2025</p>
+        </li>
+
+        <li class="resource-card" data-resource
+            data-topic="communication" data-format="guide" data-language="french"
+            data-search="advocacy messaging plaidoyer messages communication campaign french">
+          <span class="tag">Communication</span>
+          <h2 lang="fr">Messages de plaidoyer qui circulent</h2>
+          <p lang="fr">Adapter un message de plaidoyer à différents publics sans en perdre le sens.</p>
+          <p class="resource-meta">Guide · French · 6 pages · Updated June 2025</p>
+        </li>
+
+      </ul>
+
+      <div class="empty-state" data-empty-state hidden>
+        <h2>No resources match those filters</h2>
+        <p>Try a broader keyword, or clear the filters to see the full library.</p>
+        <button class="btn btn-secondary" type="button" data-reset>Clear filters</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h2>Global Platforms</h2>
+        <p>A network of locally rooted youth spaces, supported by a Secretariat.</p>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <ul class="footer-links">
+          <li><a href="resources.html">Resource library</a></li>
+          <li><a href="opportunities.html">Opportunities</a></li>
+          <li><a href="standards.html">Design standards</a></li>
+          <li><a href="responsible.html">Responsible practice</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul class="footer-links">
+          <li><a href="mailto:network@example.org">network@example.org</a></li>
+          <li><a href="responsible.html">Report a concern</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-note">
+      This is a concept prototype created as an independent design exercise.
+      It is not affiliated with, endorsed by, or connected to ActionAid Denmark
+      or ActionAid International. All names, sessions, resources and quotations
+      are fictional, and no real personal data is used.
+    </p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
