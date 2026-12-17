@@ -48,38 +48,51 @@
         </p>
       </div>
 
-      <ul class="session-list">
-        <li>
+      <div data-opportunity-filters>
+        <div class="chip-row" role="group" aria-label="Filter opportunities by type">
+          <button class="chip" type="button" data-session-type="all" aria-pressed="true">All opportunities</button>
+          <button class="chip" type="button" data-session-type="peer-learning" aria-pressed="false">Peer learning</button>
+          <button class="chip" type="button" data-session-type="workshop" aria-pressed="false">Workshop</button>
+          <button class="chip" type="button" data-session-type="camp" aria-pressed="false">Camp</button>
+          <button class="chip" type="button" data-session-type="open-call" aria-pressed="false">Open call</button>
+        </div>
+        <p class="result-status" data-opportunity-status role="status" aria-live="polite">
+          4 opportunities shown.
+        </p>
+      </div>
+
+      <ul class="session-list" data-opportunity-list>
+        <li data-opportunity-type="peer-learning">
           <div class="session-date"><span>12</span>Mar</div>
           <div class="session-body">
             <h2>Peer learning: accessible content in practice</h2>
             <p>Online · 90 minutes · English with live captions · Recording shared</p>
           </div>
-          <span class="tag">Peer learning</span>
+          <button class="tag tag-button" type="button" data-session-type="peer-learning">Peer learning</button>
         </li>
-        <li>
+        <li data-opportunity-type="workshop">
           <div class="session-date"><span>26</span>Mar</div>
           <div class="session-body">
             <h2>Using AI safely for communication</h2>
             <p>Online · 60 minutes · English · Recording shared</p>
           </div>
-          <span class="tag">Workshop</span>
+          <button class="tag tag-button" type="button" data-session-type="workshop">Workshop</button>
         </li>
-        <li>
+        <li data-opportunity-type="camp">
           <div class="session-date"><span>09</span>Apr</div>
           <div class="session-body">
             <h2>Regional camp: learning design</h2>
             <p>In person · 3 days · Travel bursaries available</p>
           </div>
-          <span class="tag">Camp</span>
+          <button class="tag tag-button" type="button" data-session-type="camp">Camp</button>
         </li>
-        <li>
+        <li data-opportunity-type="open-call">
           <div class="session-date"><span>21</span>Apr</div>
           <div class="session-body">
             <h2>Open call: share a session plan</h2>
             <p>Asynchronous · Contributions reviewed by the Secretariat</p>
           </div>
-          <span class="tag">Open call</span>
+          <button class="tag tag-button" type="button" data-session-type="open-call">Open call</button>
         </li>
       </ul>
     </div>
@@ -140,5 +153,6 @@
   </div>
 </footer>
 
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>

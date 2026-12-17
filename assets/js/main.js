@@ -9,6 +9,47 @@
 (function () {
   'use strict';
 
+  var opportunityRoot = document.querySelector('[data-opportunity-filters]');
+  if (opportunityRoot) {
+    var opportunityButtons = Array.prototype.slice.call(
+      document.querySelectorAll('[data-session-type]')
+    );
+    var opportunityCards = Array.prototype.slice.call(
+      document.querySelectorAll('[data-opportunity-type]')
+    );
+    var opportunityStatus = document.querySelector('[data-opportunity-status]');
+
+    function applyOpportunityFilter(type) {
+      var visible = 0;
+
+      opportunityCards.forEach(function (card) {
+        var isVisible = type === 'all' || card.dataset.opportunityType === type;
+        card.hidden = !isVisible;
+        if (isVisible) visible += 1;
+      });
+
+      opportunityButtons.forEach(function (button) {
+        button.setAttribute(
+          'aria-pressed',
+          button.dataset.sessionType === type ? 'true' : 'false'
+        );
+      });
+
+      if (opportunityStatus) {
+        opportunityStatus.textContent = visible +
+          (visible === 1 ? ' opportunity shown.' : ' opportunities shown.');
+      }
+    }
+
+    opportunityButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
+        applyOpportunityFilter(button.dataset.sessionType);
+      });
+    });
+
+    applyOpportunityFilter('all');
+  }
+
   var root = document.querySelector('[data-resource-filters]');
   if (!root) return;
 
